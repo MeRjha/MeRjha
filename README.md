@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hola, soy Jhair 👋
 
-<!--
-**MeRjha/MeRjha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de VII ciclo de Ingeniería de Sistemas e Informática en la UTP (Lima, Perú).
+Me interesa el desarrollo web full stack y busco **prácticas pre-profesionales** en desarrollo de software o soporte TI.
 
-Here are some ideas to get you started:
+## Tecnologías
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Lenguajes:** Java, JavaScript, SQL
+- **Frameworks:** Spring Boot, React, Angular, Bootstrap
+- **Bases de datos:** MySQL, JPA/Hibernate
+- **Seguridad:** Spring Security, JWT
+- **Herramientas:** Git/GitHub, GitHub Actions, Docker, Scrum
+
+## Contacto
+
+- 📧 mezajhair206work@gmail.com
+- 💼 https://www.linkedin.com/in/jhair-meza-alcedo-537176319/
