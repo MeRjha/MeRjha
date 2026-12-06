@@ -59,4 +59,4 @@ Me caracterizo por ser responsable, analítico y adaptable, con buena disposici�
 ## 📫 Contacto
 
 - 📧 mezajhair206work@gmail.com
-- 💼 [LinkedIn]([tu enlace])
+- 💼 https://www.linkedin.com/in/jhair-meza-alcedo-537176319/
