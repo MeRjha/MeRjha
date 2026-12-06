@@ -52,7 +52,6 @@ Me caracterizo por ser responsable, analítico y adaptable, con buena disposici�
 ## 🌎 Idiomas
 
 - Español: Nativo
-- Inglés: [nivel]
 
 ---
 
