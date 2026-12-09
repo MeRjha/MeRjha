@@ -15,7 +15,6 @@ Busco **prácticas pre-profesionales** donde pueda aplicar lo que aprendo y segu
 - 💻 Desarrollo web full stack
 - 🛠️ Soporte y gestión de TI
 - 🔐 Seguridad en aplicaciones web
-- 📋 Metodologías ágiles (Scrum)
 
 Me caracterizo por ser responsable, analítico y adaptable, con buena disposición para el trabajo en equipo.
 
